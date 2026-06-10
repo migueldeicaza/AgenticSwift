@@ -1,0 +1,41 @@
+{
+  "object" : {
+    "artifacts" : [
+
+    ],
+    "dependencies" : [
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "agenticswift",
+          "kind" : "fileSystem",
+          "location" : "/Users/miguel/cvs/AgenticSwift",
+          "name" : "AgenticSwift"
+        },
+        "state" : {
+          "name" : "fileSystem",
+          "path" : "/Users/miguel/cvs/AgenticSwift"
+        },
+        "subpath" : "agenticswift"
+      },
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "swift-syntax",
+          "kind" : "fileSystem",
+          "location" : "/Users/miguel/cvs/swift-syntax",
+          "name" : "swift-syntax"
+        },
+        "state" : {
+          "name" : "fileSystem",
+          "path" : "/Users/miguel/cvs/swift-syntax"
+        },
+        "subpath" : "swift-syntax"
+      }
+    ],
+    "prebuilts" : [
+
+    ]
+  },
+  "version" : 7
+}
